@@ -1,16 +1,14 @@
-## Hi there 👋
+# Domkms
 
-<!--
-**Domkms/Domkms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`somewhere between 0 and 1`
 
-Here are some ideas to get you started:
+**Languages** · Python, C++, JavaScript, HTML, CSS  
+**Technologies** · Node.js, Express, Electron, SQLite  
+**Tools** · VS Code, Visual Studio, Git  
+**Operating systems** · Windows, Android, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### GitHub
+
+![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDomkms&query=%24.public_repos&label=public%20repos&style=flat-square&labelColor=21262d&color=484f58)
+![GitHub stars](https://img.shields.io/github/stars/Domkms?label=stars&style=flat-square&labelColor=21262d&color=484f58)
+![GitHub followers](https://img.shields.io/github/followers/Domkms?label=followers&style=flat-square&labelColor=21262d&color=484f58)
